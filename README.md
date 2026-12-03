@@ -92,7 +92,7 @@ How replies work:
 - Codex's final answer is sent back on the channel the person used (a threaded email reply, or SMS
   without markdown). On a live call it is spoken as it streams.
 - If Codex already replied with a tool, or answers `NO_REPLY`, nothing extra is sent.
-- On calls the agent says it is an AI, and it only calls Indian numbers within TRAI calling hours.
+- On calls the agent says it is an AI.
 
 ## Configuration
 

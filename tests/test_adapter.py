@@ -83,7 +83,8 @@ async def test_threads_never_escalate_and_default_to_read_only() -> None:
     assert opts["approval_mode"] is ApprovalMode.deny_all
     assert opts["sandbox"] is Sandbox.read_only
     assert opts["cwd"] and Path(opts["cwd"]).is_dir()
-    assert "NO_REPLY" in opts["developer_instructions"] and "TRAI" in opts["developer_instructions"]
+    assert "NO_REPLY" in opts["developer_instructions"] and "You are an AI" in opts["developer_instructions"]
+    assert "9 PM IST" not in opts["developer_instructions"]
     await a.close()
 
 
